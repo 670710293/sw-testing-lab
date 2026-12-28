@@ -1,0 +1,11 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,1.05,1,none,invalid,BVA
+TC02,0,51,normal,invalid,"BVA,EQ"
+TC03,7.5,100,VIP,212.5,BVA
+TC04,21,5,none,invalid,"BVA,EQ"
+TC05,20,500,normal,427.5,BVA
+TC06,2.5,1,VIP,85,BVA
+TC07,10,550,none,400,BVA
+TC08,17.5,150,normal,380,BVA
+TC09,10,0,VIP,invalid,"BVA,EQ"
+TC10,1.1,201,none,200,BVA
